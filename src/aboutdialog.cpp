@@ -43,7 +43,7 @@ void AboutDialog::setupUi() {
     nameLabel->setStyleSheet("font-size: 20px; font-weight: 800; color: #60a5fa;");
     titleRow->addWidget(nameLabel);
 
-    auto *versionBadge = new QLabel("v1.0.0");
+    auto *versionBadge = new QLabel("v1.0.5");
     versionBadge->setStyleSheet("background-color: #1e3a8a; color: #93c5fd; font-size: 11px; font-weight: 700; "
                                 "padding: 2px 8px; border-radius: 10px; border: 1px solid #3b82f6;");
     titleRow->addWidget(versionBadge);
